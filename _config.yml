@@ -58,7 +58,7 @@ plugins:
   - jekyll-sitemap
   - jekyll-feed
   - jekyll-paginate
-paginate: 8
+paginate: 7
 
 # Exclude these files from your production _site
 exclude:
